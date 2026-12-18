@@ -1,1 +1,57 @@
-reference/
+# ==============================================================================
+# 《大道争锋》中式水墨动画化项目 · .gitignore
+# 原则：代码、分镜文档、可复用轻量资产(.png/.svg/.blend模板)入库；
+#      大体积成片视频、参考原片、临时校验帧、Blender自动备份与缓存不入库。
+# ==============================================================================
+
+# --- Blender 自动备份与缓存 ---
+*.blend1
+*.blend2
+*.blend3
+*.blend@
+*.bphys
+*.vdb
+blendcache_*/
+
+# --- 渲染输出大文件与临时校验帧 ---
+renders/*.mp4
+renders/*.mkv
+renders/*.mov
+renders/*.avi
+renders/*.wav
+renders/*.mp3
+renders/compare_*/
+renders/*_keyframes/
+renders/previews/
+renders/tmp/
+
+# --- 外部参考大视频（保留目录结构，不提交版权/大体积原片） ---
+reference/*.mp4
+reference/*.mkv
+reference/*.mov
+reference/*.mp3
+reference/*.wav
+reference/keyframes/
+
+# --- 临时生图草稿与预览 ---
+assets/previews/
+*_raw.png
+*_raw.jpg
+tmp/
+scratch/
+
+# --- Python 缓存与虚拟环境 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# --- 操作系统与编辑器杂项 ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.vscode/
+.idea/
