@@ -25,13 +25,15 @@ renders/*_keyframes/
 renders/previews/
 renders/tmp/
 
-# --- 外部参考大视频（保留目录结构，不提交版权/大体积原片） ---
+# --- 外部参考大视频与全书原文（保留本地使用，不提交版权大文件） ---
 reference/*.mp4
 reference/*.mkv
 reference/*.mov
 reference/*.mp3
 reference/*.wav
 reference/keyframes/
+assets/full-books/*.txt
+assets/full-books/*.epub
 
 # --- 临时生图草稿与预览 ---
 assets/previews/
